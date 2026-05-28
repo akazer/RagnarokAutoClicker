@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+
+# User config (machine-specific PIDs and macro setup)
+config.json
+
+# Logs
+*.txt
+*.log
+
+# VS/Rider
+.vs/
+*.user
+*.suo
+.idea/
+
+# Publish output
+publish/
+
+# Claude Code local settings
+.claude/
+
+# Interception extracted binaries (zip already included)
+interception_setup/extracted/
